@@ -47,3 +47,11 @@
 .photo-dialog-inner{display:flex;flex-direction:column;min-width:0}.photo-head{padding:14px 16px;display:flex;align-items:flex-start;justify-content:space-between;gap:12px}.photo-head h2{font-size:clamp(1rem,3vw,1.35rem);margin:0}.photo-head p{font-size:.83rem;margin:4px 0 0;color:var(--muted)}.photo-head p:empty{display:none}#photo-close{font-size:28px;line-height:1;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:50%;width:44px;height:44px;flex:none;cursor:pointer}.photo-stage{position:relative;display:grid;place-items:center;min-height:130px;background:#10292d}.photo-stage img{width:100%;height:auto;max-height:65dvh;object-fit:contain;display:block;touch-action:pan-y pinch-zoom}.photo-nav{position:absolute;z-index:1;top:50%;transform:translateY(-50%);height:44px;width:40px;border:1px solid #ffffff99;border-radius:12px;background:#10292ddd;color:white;font-size:30px;cursor:pointer}#photo-prev{left:10px}#photo-next{right:10px}.photo-foot{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;padding:12px 16px;font-size:.78rem;color:var(--muted)}#photo-video{color:white;background:#087b78;border-radius:8px;padding:8px 12px;text-decoration:none}#photo-credit a{color:var(--accent)}
 @media(max-width:650px){#photo-dialog{max-width:96vw;border-radius:14px}.photo-head{padding:11px 12px}.photo-foot{padding:10px 12px}.photo-stage img{max-height:64dvh}}
 #photo-error{color:#fff;padding:18px;text-align:center}.photo-stage img[hidden]{display:none!important}
+/* Category-first navigation: optional tools remain in the expandable panel. */
+.toolbar .category-row{margin:0;gap:8px;align-items:center}
+.toolbar #filter-toggle{min-height:40px;padding:6px 12px}
+.toolbar #map-toggle{min-height:40px}
+#filter-panel .toolbar-top{margin:0 0 10px}
+.result-meta{display:flex;align-items:center;justify-content:space-between;gap:8px}
+#clear-filters{border:0;background:transparent;color:var(--accent);font:inherit;font-size:.78rem;padding:5px 0;cursor:pointer;text-decoration:underline}
+@media(max-width:650px){.toolbar .category-row{gap:5px}.toolbar #filter-toggle{font-size:.8rem;padding:6px 8px}.toolbar #map-toggle{padding:6px 8px}#category-select{min-width:0;flex:1;font-size:.83rem}.toolbar #count{padding-top:6px}}
